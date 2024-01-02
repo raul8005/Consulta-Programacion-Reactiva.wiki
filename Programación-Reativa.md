@@ -1,4 +1,4 @@
-**PROGRAMACIÓN REACTIVA **
+**PROGRAMACIÓN REACTIVA**
 
 La programación reactiva, o Reactive Programming,  es un paradigma enfocado en el trabajo con flujos de datos finitos o infinitos de manera asíncrona, permitiendo que estos datos se propaguen generando cambios en la aplicación, es decir, “reaccionan” a los datos ejecutando una serie de eventos
 
@@ -16,7 +16,7 @@ El concepto de desarrollo reactivo se basa en el manejo de datos como operadores
 
 ***Resilientes:*** se mantienen responsivos incluso cuando se enfrentan a situaciones de error.
 
-***Elásticos:***se mantienen responsivos incluso ante aumentos en la carga de trabajo.
+***Elásticos:*** se mantienen responsivos incluso ante aumentos en la carga de trabajo.
 
 ***Orientados a mensajes:*** minimizan el acoplamiento entre componentes al establecer interacciones basadas en el intercambio de mensajes de manera asíncrona. Afectando (de manera positiva) todo el sistema. 
 
