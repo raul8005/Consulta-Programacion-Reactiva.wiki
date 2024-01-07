@@ -1,3 +1,7 @@
 https://platzi.com/blog/programacion-reactiva/#:~:text=La%20programación%20reactiva%20es%20un,flujo%20de%20datos%20que%20cambia.
 
 https://slashmobility.com/blog/2019/09/programacion-reactiva/
+
+Patrón Observer:
+
+https://reactiveprogramming.io/blog/es/patrones-de-diseno/observer
