@@ -16,7 +16,7 @@ El concepto de desarrollo reactivo se basa en el manejo de datos como operadores
 
 ***Resilientes:*** se mantienen responsivos incluso cuando se enfrentan a situaciones de error.
 
-***Elásticos:*** se mantienen responsivos incluso ante aumentos en la carga de trabajo.
+***Elásticos:*** se mantienen responsivos incluso ante aumentos en la carga de trabajo, y no perderla respuesta hacia el implemento de datos.
 
 ***Orientados a mensajes:*** minimizan el acoplamiento entre componentes al establecer interacciones basadas en el intercambio de mensajes de manera asíncrona. Afectando (de manera positiva) todo el sistema. 
 
