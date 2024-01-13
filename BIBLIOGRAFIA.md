@@ -8,6 +8,8 @@ Patrón Observer:
 
 https://reactiveprogramming.io/blog/es/patrones-de-diseno/observer
 
+https://codigofacilito.com/articulos/patron-observable
+
 Ventajas y Desventajas:
 
 https://www.udemy.com/course/programacion-reactiva-con-spring-boot-2-en-espanol/
