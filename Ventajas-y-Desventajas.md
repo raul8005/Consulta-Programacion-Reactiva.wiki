@@ -10,7 +10,7 @@
 
 ***Fácil mantenimiento:*** El código reactivo suele ser más modular y fácil de mantener.
 
-**DESVENTAJAS: **
+**DESVENTAJAS:**
 
 ***Complejidad:*** Los conceptos y patrones reactivos como el flujo de datos asíncrono pueden ser más difíciles de entender.
 
