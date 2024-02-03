@@ -10,14 +10,4 @@ El concepto de desarrollo reactivo se basa en el manejo de datos como operadores
 
 **- Observador (Observer):** Es el consumidor de los datos del Observable. Se suscribe al Observable para recibir nuevos datos y eventos. El Observador es el suscriptor, recibe los eventos.
 
-**Caracteristicas de la programacion reactiva:**
-
-***Responsivos:*** aseguran la calidad del servicio cumpliendo unos tiempos de respuesta establecidos. Además define límites en dichos tiempos de respuesta, de forma que los problemas pueden ser detectados rápidamente y tratados de forma efectiva
-
-***Resilientes:*** se mantienen responsivos incluso cuando se enfrentan a situaciones de error.
-
-***Elásticos:*** se mantienen responsivos incluso ante aumentos en la carga de trabajo, y no perderla respuesta hacia el implemento de datos.
-
-***Orientados a mensajes:*** minimizan el acoplamiento entre componentes al establecer interacciones basadas en el intercambio de mensajes de manera asíncrona. Afectando (de manera positiva) todo el sistema. 
-
 ![image](https://github.com/raul8005/Consulta-Programacion-Reactiva/assets/115649621/26ade3e2-2cb7-40fc-8f02-f8d538d5850d)
